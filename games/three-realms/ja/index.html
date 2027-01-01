@@ -44,7 +44,7 @@
 <p class="lang"><a href="../">English</a> · <a href="../ko/">한국어</a> · <a href="../zh-Hant/">繁體中文</a> · <a href="../zh-Hans/">简体中文</a></p>
 <header>
   <h1>プライバシーポリシー — 三国天下</h1>
-  <p class="eff">施行日: 2026年12月30日（初版 2026年9月20日）</p>
+  <p class="eff">施行日: 2027年1月1日（初版 2026年9月20日）</p>
 </header>
 
 <p class="lead">三国天下（以下「本ゲーム」）は、お客様のプライバシーを尊重します。本ポリシーは、本ゲームがどのような情報をどのように取り扱うかを説明するものです。要約すると、<strong>本ゲームは氏名・連絡先・正確な位置情報などの個人情報を収集しません。</strong>一人で遊ぶゲームであり、アカウントも広告もありません。自動的に端末の外に送られるのは<strong>匿名のプレイ統計</strong>（第2条）だけで、設定からいつでもオフにできます。「ご意見を送る」に書いた内容は、お客様が送信を押したときにのみ送信します（第11条）。</p>
@@ -107,7 +107,7 @@
   <thead><tr><th>プラットフォーム</th><th>要求する権限</th></tr></thead>
   <tbody>
     <tr><td>Android</td><td><strong><code>INTERNET</code>・<code>VIBRATE</code>・<code>com.android.vending.BILLING</code>・<code>com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE</code>・<code>android.permission.ACCESS_NETWORK_STATE</code>・<code>com.syddstudio.threerealms.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>・<code>android.permission.WAKE_LOCK</code>（バージョン 1.4.3 から）の 7 つ。</strong><code>INTERNET</code> は第2条のプレイ統計とお客様ご自身が送るご意見（第11条）の送信にのみ使い、<code>VIBRATE</code> は触覚フィードバック用で、いかなる情報も読み取ったり送信したりできません。<code>BILLING</code> は第6条の任意の解放のために Google Play の購入画面を開くのに使います。<code>BIND_GET_INSTALL_REFERRER_SERVICE</code> は端末内の Google Play アプリに、本ゲームをどのリンクからインストールしたか（第2条のインストール経路）を問い合わせるためだけに使います（バージョン 1.2.1 から）。<code>ACCESS_NETWORK_STATE</code> は Google Play 決済ライブラリが追加する権限で、インターネット接続の有無を確認するだけで、いかなる情報も読み取りません。<code>DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code> は Android サポートライブラリ（AndroidX）が追加するアプリ内部専用の権限で、他のアプリが本ゲームの内部信号を受け取れないようにするためのものであり、お客様の情報とは関係ありません。<code>WAKE_LOCK</code> は Firebase が追加する権限で、統計を送信している間に端末がスリープしないようにするためだけに使い、いかなる情報も読み取りません。</td></tr>
-    <tr><td>iOS</td><td><strong>なし。</strong>プライバシー利用目的の記述（カメラ・マイク・位置情報・連絡先・写真・トラッキング）を一切宣言していません。</td></tr>
+    <tr><td>iOS</td><td><strong>カメラのみ（バージョン1.4.3から）。</strong>新君主の肖像に使う写真を撮影するときにだけ許可を求めます。撮った写真が開発者に送信されることはありません。許可しなくてもゲームはそのまま遊べます。その他のプライバシー利用目的の記述（マイク・位置情報・連絡先・写真・トラッキング）は宣言していません。</td></tr>
     <tr><td>Toss アプリ（Apps in Toss）</td><td><strong>なし。</strong>Toss アプリを通じてカメラ・位置情報・連絡先などの権限を一切要求しません。</td></tr>
   </tbody>
 </table>
@@ -167,10 +167,11 @@
     <tr><td>2026-12-25</td><td>バージョン 1.4.3 から、購入に成功すると購入した商品のストア価格と通貨もプレイ統計として送信 — 第2条の表の「購入イベント」と第6条をそれに合わせて修正。バージョン 1.4.2 までは価格を送信しません</td></tr>
     <tr><td>2026-12-25</td><td>第1条 — 肖像に選んだ写真の保存場所と、端末の自動バックアップについての説明を追加</td></tr>
     <tr><td>2026-12-30</td><td>① 訂正（公開済みのバージョンにも該当） — 以前の文面では IP アドレスを収集しない設定と記載していましたが、実際にはプレイ統計の送信を始めたバージョン 1.1.0 から 2026年12月28日まで、IP アドレスが統計と一緒に保存されていました。それ以降は保存していません。IP アドレスから推定したおおよその地域、端末の言語・タイムゾーン、画面サイズ、WebView のバージョン、利用時間、アプリが異常終了した記録も第2条の表に記載しました。② バージョン 1.4.3 から — 同じプレイ統計を Google Firebase Analytics にも保管します（第2条の表・オフにする方法・保存、第3条、第4条の Android <code>WAKE_LOCK</code> 権限、第8条、第9条）</td></tr>
+    <tr><td>2027-01-01</td><td>第4条 — iOS のカメラ権限を記載（バージョン1.4.3から・肖像写真を撮影するときのみ）</td></tr>
   </tbody>
 </table>
 
-<footer>© 2026 三国天下 (SYDD Studio). 最終更新: 2026-12-30</footer>
+<footer>© 2026 三国天下 (SYDD Studio). 最終更新: 2027-01-01</footer>
 </div>
 </body>
 </html>

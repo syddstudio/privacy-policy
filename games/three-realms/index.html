@@ -44,7 +44,7 @@
 <p class="lang"><a href="ko/">한국어</a> · <a href="ja/">日本語</a> · <a href="zh-Hant/">繁體中文</a> · <a href="zh-Hans/">简体中文</a></p>
 <header>
   <h1>Privacy Policy — Three Realms</h1>
-  <p class="eff">Effective date: December 30, 2026 (first version: August 28, 2026)</p>
+  <p class="eff">Effective date: January 1, 2027 (first version: August 28, 2026)</p>
 </header>
 
 <p class="lead">Three Realms (삼국천하, the "game") respects your privacy. This policy explains what information the game handles and how. In short, <strong>the game does not collect personal information such as your name, contact details, or precise location.</strong> It is a single-player game with no accounts and no advertising. The only thing that leaves your device automatically is <strong>anonymous play statistics</strong> (Section 2), which you can turn off in Settings at any time; feedback you write is sent only when you choose to send it (Section 11).</p>
@@ -107,7 +107,7 @@
   <thead><tr><th>Platform</th><th>Permissions requested</th></tr></thead>
   <tbody>
     <tr><td>Android</td><td><strong><code>INTERNET</code>, <code>VIBRATE</code>, <code>com.android.vending.BILLING</code>, <code>com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE</code>, <code>android.permission.ACCESS_NETWORK_STATE</code>, <code>com.syddstudio.threerealms.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code> and, from version 1.4.3, <code>android.permission.WAKE_LOCK</code>.</strong> <code>INTERNET</code> is used solely to send the play statistics in Section 2 and feedback you choose to send (Section 11); <code>VIBRATE</code> is for haptic effects and cannot read or send any data; <code>BILLING</code> lets the game open Google Play's purchase screen for the optional unlocks in Section 6; <code>BIND_GET_INSTALL_REFERRER_SERVICE</code> only asks the Google Play app on your device which link the game was installed from (install source in Section 2, from version 1.2.1); <code>ACCESS_NETWORK_STATE</code> is added by the Google Play Billing library and only checks whether an internet connection is available, reading no information; <code>DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code> is an app-internal permission added by the Android support library (AndroidX) that stops other apps from receiving the game's internal signals and has nothing to do with your data; <code>WAKE_LOCK</code> is added by Firebase and only keeps the device awake while statistics are being sent, reading no information.</td></tr>
-    <tr><td>iOS</td><td><strong>None.</strong> The app declares no privacy usage descriptions (no camera, microphone, location, contacts, photos, or tracking).</td></tr>
+    <tr><td>iOS</td><td><strong>Camera only (from version 1.4.3).</strong> It is requested only when you choose to take a photo for your custom lord’s portrait, and the photo is never sent to the developer. The game works the same if you decline. The app declares no other privacy usage descriptions (no microphone, location, contacts, photos, or tracking).</td></tr>
     <tr><td>Toss app (Apps in Toss)</td><td><strong>None.</strong> The game requests no permissions (camera, location, contacts, or any other) through the Toss app.</td></tr>
   </tbody>
 </table>
@@ -168,10 +168,11 @@
     <tr><td>2026-12-25</td><td>From version 1.4.3, a successful purchase also sends the product's store price and currency as play statistics: updated "Purchase events" in Section 2 and Section 6. Versions up to 1.4.2 do not send a price</td></tr>
     <tr><td>2026-12-25</td><td>Section 1: added where photos chosen as portraits are stored, and how the phone's automatic backup treats them</td></tr>
     <tr><td>2026-12-30</td><td>(1) Correction, which also applies to versions already released: the earlier text said IP address collection was disabled, but from version 1.1.0, when play statistics began, until December 28, 2026, the IP address was stored with the statistics. It is no longer stored. The approximate region estimated from the IP address, device language and time zone, screen size, web view version, time spent, and records of the app ending abnormally are now listed in the Section 2 table too. (2) From version 1.4.3, the same play statistics are also kept in Google Firebase Analytics (Section 2 table, turning it off, and retention; Section 3; the Android <code>WAKE_LOCK</code> permission in Section 4; Sections 8 and 9)</td></tr>
+    <tr><td>2027-01-01</td><td>Section 4 — iOS camera permission added (from version 1.4.3, only when taking a portrait photo)</td></tr>
   </tbody>
 </table>
 
-<footer>© 2026 Three Realms (SYDD Studio). Last updated: 2026-12-30</footer>
+<footer>© 2026 Three Realms (SYDD Studio). Last updated: 2027-01-01</footer>
 </div>
 </body>
 </html>

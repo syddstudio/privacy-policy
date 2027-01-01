@@ -44,7 +44,7 @@
 <p class="lang"><a href="../">English</a> · <a href="../ja/">日本語</a> · <a href="../zh-Hant/">繁體中文</a> · <a href="../zh-Hans/">简体中文</a></p>
 <header>
   <h1>개인정보처리방침 — 삼국천하</h1>
-  <p class="eff">시행일: 2026년 12월 30일 (초판 2026년 8월 28일)</p>
+  <p class="eff">시행일: 2027년 1월 1일 (초판 2026년 8월 28일)</p>
 </header>
 
 <p class="lead">삼국천하(이하 "게임")는 이용자의 개인정보를 존중합니다. 본 방침은 게임이 어떤 정보를 어떻게 다루는지 설명합니다. 요약하면, <strong>게임은 이름·연락처·정밀 위치 같은 개인정보를 수집하지 않습니다.</strong> 혼자 즐기는 게임이라 계정도 광고도 없습니다. 저절로 기기 밖으로 나가는 것은 <strong>익명 플레이 통계</strong>(2절) 하나뿐이며, 설정에서 언제든 끌 수 있습니다. 「의견 보내기」에 쓴 글은 이용자가 보내기를 눌렀을 때만 보냅니다(11절).</p>
@@ -107,7 +107,7 @@
   <thead><tr><th>플랫폼</th><th>요구하는 권한</th></tr></thead>
   <tbody>
     <tr><td>Android</td><td><strong><code>INTERNET</code>, <code>VIBRATE</code>, <code>com.android.vending.BILLING</code>, <code>com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE</code>, <code>android.permission.ACCESS_NETWORK_STATE</code>, <code>com.syddstudio.threerealms.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>, <code>android.permission.WAKE_LOCK</code>(버전 1.4.3부터) 일곱 개.</strong> <code>INTERNET</code>은 2절의 플레이 통계와 이용자가 직접 보내는 의견(11절) 전송에만 쓰고, <code>VIBRATE</code>는 진동 효과용이며 어떤 정보도 읽거나 보낼 수 없습니다. <code>BILLING</code>은 6절의 선택 해금을 위해 Google Play 결제 화면을 여는 데 씁니다. <code>BIND_GET_INSTALL_REFERRER_SERVICE</code>는 기기 안의 Google Play 앱에 이 게임을 어느 링크로 설치했는지(2절 설치 경로)를 묻는 데만 씁니다(버전 1.2.1부터). <code>ACCESS_NETWORK_STATE</code>는 Google Play 결제 라이브러리가 함께 넣는 권한으로, 인터넷 연결 여부만 확인하며 어떤 정보도 읽지 않습니다. <code>DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>은 Android 지원 라이브러리(AndroidX)가 넣는 앱 내부 전용 권한으로, 다른 앱이 이 게임의 내부 신호를 받지 못하게 막는 용도이며 이용자 정보와 무관합니다. <code>WAKE_LOCK</code>은 Firebase가 함께 넣는 권한으로, 통계를 보내는 동안 기기가 잠들지 않게 하는 데만 쓰며 어떤 정보도 읽지 않습니다.</td></tr>
-    <tr><td>iOS</td><td><strong>없음.</strong> 카메라·마이크·위치·연락처·사진·추적 등 어떤 개인정보 사용 설명도 선언하지 않습니다.</td></tr>
+    <tr><td>iOS</td><td><strong>카메라(버전 1.4.3부터)</strong> 하나. 신군주의 초상으로 쓸 사진을 «사진 찍기»로 찍을 때만 묻고, 찍은 사진은 개발자에게 보내지 않습니다. 허용하지 않아도 게임은 그대로 할 수 있습니다. 마이크·위치·연락처·사진·추적 등 다른 개인정보 사용 설명은 선언하지 않습니다.</td></tr>
     <tr><td>토스 앱(앱인토스)</td><td><strong>없음.</strong> 토스 앱을 통해 카메라·위치·연락처 등 어떤 권한도 요청하지 않습니다.</td></tr>
   </tbody>
 </table>
@@ -175,10 +175,11 @@
     <tr><td>2026-12-25</td><td>버전 1.4.3부터 구매에 성공하면 산 상품의 스토어 가격과 통화도 플레이 통계로 보냅니다 — 2절 표의 「구매 이벤트」와 6절을 그에 맞게 수정. 버전 1.4.2까지는 가격을 보내지 않습니다</td></tr>
     <tr><td>2026-12-25</td><td>1절 — 초상으로 고른 사진의 저장 위치와 휴대폰 자동 백업 설명 추가</td></tr>
     <tr><td>2026-12-30</td><td>① 바로잡음(이미 나간 버전에도 해당) — 이전 문구에는 IP 주소를 수집하지 않도록 설정했다고 적었으나, 실제로는 플레이 통계를 처음 보낸 버전 1.1.0부터 2026년 12월 28일까지 IP 주소가 통계에 함께 저장됐습니다. 그 뒤로는 저장하지 않습니다. IP 주소로 추정한 대략적 지역, 기기 언어·시간대, 화면 크기, 웹뷰 버전, 사용 시간, 앱이 비정상으로 끝난 기록도 2절 표에 적었습니다. ② 버전 1.4.3부터 — 같은 플레이 통계를 Google Firebase Analytics에도 보관합니다(2절 표·끄는 법·보관, 3절, 4절 Android <code>WAKE_LOCK</code> 권한, 8절, 9절)</td></tr>
+    <tr><td>2027-01-01</td><td>4절 — iOS 카메라 권한 기재(버전 1.4.3부터 · 신군주 초상 사진을 직접 찍을 때만)</td></tr>
   </tbody>
 </table>
 
-<footer>© 2026 삼국천하 (SYDD Studio) · 최종 수정: 2026-12-30</footer>
+<footer>© 2026 삼국천하 (SYDD Studio) · 최종 수정: 2027-01-01</footer>
 </div>
 </body>
 </html>
